@@ -12,6 +12,7 @@ II Semestre 2021
 * Yordan 
 
 Planificación (Azure Devops):
+https://dev.azure.com/mauronav006/Image%20Recovery-Rent%20a%20Car
 
 
 
