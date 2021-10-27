@@ -35,7 +35,7 @@ https://dev.azure.com/mauronav006/Image%20Recovery-Rent%20a%20Car
 ## c. Descripción de las estructuras de datos desarrolladas.
 
 ### c.1 Qt
-Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones multiplataforma. En esta ocasión, es utilizada para crear los elementos del juego como bloques y la bola, la plataforma del jugador y el diseño de la ventana. Además, con esta herramienta se detecta la colisión de objetos en pantalla y se administra el input del jugador para mover la nave e interactuar con el programa.
+Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones multiplataforma. En esta ocasión, es utilizada para crear 
 
 ***
 
