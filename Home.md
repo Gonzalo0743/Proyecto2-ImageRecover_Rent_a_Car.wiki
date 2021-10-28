@@ -9,7 +9,7 @@ II Semestre 2021
 
 * Gonzalo Acuña Madrigal - 2020113084
 * Mauro Navarro Obando - 2018170753
-* Yordan 
+* Yordan Rojas Díaz - 2019072623
 
 Planificación (Azure Devops):
 
