@@ -39,15 +39,32 @@ En ambas aplicaciones se deben utilizar buenas prácticas para el diseño y elab
 ## c. Descripción de las estructuras de datos desarrolladas.
 
 ### c.1 Qt
-Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones multiplataforma. En esta ocasión, es utilizada para crear las ventanas de la interfaz, junto con sus botones que dirigen a las ventanas de las diferentes aplicaciones.
-***
+Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones multiplataforma. En esta ocasión, es utilizada para crear los elementos del juego como bloques y la bola, la plataforma del jugador y el diseño de la ventana. Además, con esta herramienta se detecta la colisión de objetos en pantalla y se administra el input del jugador para mover la nave e interactuar con el programa.
 
+### c.2 Estructura Grafo
+Un grafo en el ámbito de las ciencias de la computación es un tipo abstracto de datos, que consiste en un conjunto de nodos y un conjunto de arcos que establecen relaciones entre los nodos. En este caso los Nodos representarán la información de las cuidades a las entre las cuales puede viajar un usuario. Las aristas o arcos representan las distacias entre cuidades. 
+
+***
 
 
 ## d. Descripción detallada de los algoritmos desarrollados.
 
+### d.1 Algorítmo Genético:
 
+Se desarrolla un algorítmo genético el cual se utiliza para dar tratamiento a una imágen, con el objetivo principal de reconstruir una sección de la imágen utilizando los conceptos que conforman una estructura correcta de un algortímo genético. En este caso dicho algorítmo se ha orientado al tratamiento de una matriz, la cual como tal es una representación interna de una imagen; el algorítmo determina un sector de la imagen que se encuentre completo y utiliza este como objetivo, de este modo genera una población inicial del tamaño del sector faltante y empieza a generar poblaciones conformadas por individuos que son sub imagenes, a estas se les determina un valor de proximidad con respecto al objetivo basándose en algunas reglas que hemos determinado.
+Con forme las generaciones pasan el objetivo es que el algoritmo vaya acercándose al objetivo hasta que tenga logre generar la imagen que va en el segmento faltante, ya sea la imagen enxacta o una apriximación bastante cercana.
+El algoritmo se basa en la generación de una población inicial y luego un ciclo de iteraciones que califica a los individuos de la población y si aun no hay un resultado certero se hace una reproducción de individuos para generar una nueva población de imágenes.
 
+### d.2 Algorítmo de Backtracking:
+
+El algorítmo de backtracking para este proyecto va orientado al recorrido de un grafo, esto con la intención de poder viajar entre cada uno de los nodos del grafo y determinar cuál es el camino más óptimo para un supuesto automóvil si el cuaal requiere viajar de un punto A a un punto B.
+El algorítmo de back tracking tomará una de las soluciones, hasta encontrar una combinacón que se acomode a los requerimientos, y a continúa hasta llegar al punto B, si en una de las iteraciones, una solución no cumple el objetivo, el algoritmo retrocederá hasta la última solución que se acomode al objetivo y de acá intentará con otro camino del grafo hasta encontrar el más óptimo para la solución.
+
+## e. Probelmas encontrados.
+
+### e.1  Descomposición de una imagen en una matriz de colores: Hubo diversos problemas para lograr representar una imagen como una mátriz con codigos de colores. Logramos solucionar este problema utilizando la librería de OpenCV para C++.
+
+### e.2 Unión de librerías de Qt y OpenCV: Las imagenes se representaban y creaban con la librería de OpenCV y la interfaz on Qt por tanto debimo unir ambas librerías para trabajar correctamente.
 
 
 ***
