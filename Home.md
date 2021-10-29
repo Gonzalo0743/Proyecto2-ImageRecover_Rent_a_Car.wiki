@@ -62,9 +62,13 @@ El algorítmo de back tracking tomará una de las soluciones, hasta encontrar un
 
 ## e. Probelmas encontrados.
 
-### e.1  Descomposición de una imagen en una matriz de colores: Hubo diversos problemas para lograr representar una imagen como una mátriz con codigos de colores. Logramos solucionar este problema utilizando la librería de OpenCV para C++.
+### e.1  Descomposición de una imagen en una matriz de colores: 
 
-### e.2 Unión de librerías de Qt y OpenCV: Las imagenes se representaban y creaban con la librería de OpenCV y la interfaz on Qt por tanto debimo unir ambas librerías para trabajar correctamente.
+Hubo diversos problemas para lograr representar una imagen como una mátriz con codigos de colores. Logramos solucionar este problema utilizando la librería de OpenCV para C++.
+
+### e.2 Unión de librerías de Qt y OpenCV: 
+
+Las imagenes se representaban y creaban con la librería de OpenCV y la interfaz on Qt por tanto debimo unir ambas librerías para trabajar correctamente.
 
 
 ***
