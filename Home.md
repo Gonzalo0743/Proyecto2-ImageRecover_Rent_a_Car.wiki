@@ -39,8 +39,7 @@ En ambas aplicaciones se deben utilizar buenas prácticas para el diseño y elab
 ## c. Descripción de las estructuras de datos desarrolladas.
 
 ### c.1 Qt
-Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones multiplataforma. En esta ocasión, es utilizada para crear los elementos del juego como bloques y la bola, la plataforma del jugador y el diseño de la ventana. Además, con esta herramienta se detecta la colisión de objetos en pantalla y se administra el input del jugador para mover la nave e interactuar con el programa.
-
+Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones multiplataforma. En esta ocasión, es utilizada para crear las ventanas de la interfaz, junto con sus botones que dirigen a las ventanas de las diferentes aplicaciones.
 ***
 
 
