@@ -39,7 +39,9 @@ En ambas aplicaciones se deben utilizar buenas prácticas para el diseño y elab
 ## c. Descripción de las estructuras de datos desarrolladas.
 
 ### c.1 Qt
-Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones multiplataforma. En esta ocasión, es utilizada para crear los elementos del juego como bloques y la bola, la plataforma del jugador y el diseño de la ventana. Además, con esta herramienta se detecta la colisión de objetos en pantalla y se administra el input del jugador para mover la nave e interactuar con el programa.
+Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones multiplataforma. En esta ocasión, es utilizada para crear los elementos de la interfaz como las ventanas y los botones de las mismas. Además, las ventanas dirigidas también son creadas con Qt.
+
+[[https://github.com/Gonzalo0743/Proyecto2-ImageRecover_Rent_a_Car/blob/master/Wiki/Qt%20Example.png]]
 
 ### c.2 Estructura Grafo
 Un grafo en el ámbito de las ciencias de la computación es un tipo abstracto de datos, que consiste en un conjunto de nodos y un conjunto de arcos que establecen relaciones entre los nodos. En este caso los Nodos representarán la información de las cuidades a las entre las cuales puede viajar un usuario. Las aristas o arcos representan las distacias entre cuidades. 
