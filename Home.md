@@ -32,8 +32,7 @@ En ambas aplicaciones se deben utilizar buenas prácticas para el diseño y elab
 ## b. Diagramas de clases
 
 
-
-***
+![DiagramadeClases-Proyecto2](https://user-images.githubusercontent.com/50973343/139526429-d651b54f-243d-49ca-8af9-5876e3d2053d.png)
 
 
 ## c. Descripción de las estructuras de datos desarrolladas.
